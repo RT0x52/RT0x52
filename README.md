@@ -24,6 +24,5 @@
 
 ### Activity & Metrics
 
-<div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
-</div>
+
+![GitHub Metrics](./github-metrics.svg?v=2)
